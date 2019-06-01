@@ -1,1 +1,0 @@
-Steps for setting up Elasticsearch and Kibana, then running the psoftbeat to start pulling metrics.
