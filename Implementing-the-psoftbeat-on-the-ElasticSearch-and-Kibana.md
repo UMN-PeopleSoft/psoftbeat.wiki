@@ -25,15 +25,15 @@ Make sure to enable the Remote Administration configuration options on the app s
 
 Example: 
 
-;Set the value to 1 to enable embedded JMX agents, 0 to disable embedded JMX agents.
-Enable Remote Administration=1
-;Port number to use for remoted administration of domain processes. All embedded JMX agents will use the
-;port in the JMX service URL.
-Remote Administration Port=11080
-;User name for remote administration connections
-Remote Administration UserId=admin
-;Password for remote administration connections
-Remote Administration Password={V1.1}EKCacdef1234==
+    ;Set the value to 1 to enable embedded JMX agents, 0 to disable embedded JMX agents.
+    Enable Remote Administration=1
+    ;Port number to use for remoted administration of domain processes. All embedded JMX agents will use the
+    ;port in the JMX service URL.
+    Remote Administration Port=11080
+    ;User name for remote administration connections
+    Remote Administration UserId=admin
+    ;Password for remote administration connections
+    Remote Administration Password={V1.1}EKCacdef1234==
 
 ## Psoftbeat install
 
@@ -82,7 +82,7 @@ Next, update the psoftbeat.yml to connect to Kibana.
 
 Install the Java 1.8 JRE on the server if not already available.  Update the psoftbeat section in psoftbeat.yml file to the appropriate path.
 
-  - module: psoft
+    - module: psoft
     metricsets: ["stat"]
     enabled: true
     period: 30s
