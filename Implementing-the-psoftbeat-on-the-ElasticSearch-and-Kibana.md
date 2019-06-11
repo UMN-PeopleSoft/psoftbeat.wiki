@@ -44,6 +44,7 @@ In the extracted folder, you will need to setup the beat to:
 * Properly connect to Elasticsearch
 * Properly connect to Kibana
 * Path to a Java 8 JRE (Oracle or OpenJava)
+* Copy Weblogic jar file to psoftbeat folder
 * Define list of Peoplesoft targets to monitor.
 
 ### Setup Elasticsearch connection
