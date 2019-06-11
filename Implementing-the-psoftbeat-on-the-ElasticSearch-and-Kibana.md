@@ -101,7 +101,7 @@ Install the Java 1.8 JRE on the server if not already available.  Update the pso
     attribWebMetrics: "web_metric.yaml"
     attribAppMetrics: "app_metric.yaml"
     attribPrcMetrics: "prc_metric.yaml"
-    **javaPath: "/psoft/admin/software/java/jdk1.8.0/jre"**
+    javaPath: "/psoft/admin/software/java/jdk1.8.0/jre"
 
 Next you'll need to setup the inventory, blackout, and exclusion files.
 * The inventory file is your list of PeopleSoft domains to monitor (for web, app, and schedulers)
