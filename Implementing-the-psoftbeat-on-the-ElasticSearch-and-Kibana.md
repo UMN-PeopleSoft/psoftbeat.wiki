@@ -78,6 +78,13 @@ Next, update the psoftbeat.yml to connect to Kibana.
     host: "localhost:5601"
 "
 
+
+### Copy licensed Weblogic library to psoftbeat folder
+
+To connect to Weblogic domain with existing T3 default setup and extra bean libraries, you will need to copy a jar file to the extracted psoftbeat folder.
+
+From an existing Weblogic install, locate the file wlserver/server/lib/**wlthint3client.jar** file. Copy this jar to the psoftbeat folder.
+
 ### Setup Java Home and monitoring targets
 
 Install the Java 1.8 JRE on the server if not already available.  Update the psoftbeat section in psoftbeat.yml file to the appropriate path.
